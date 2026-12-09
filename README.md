@@ -1,6 +1,6 @@
-# Last Tin – Privacy Policy and Support
+# Lid On – Privacy Policy and Support
 
-Static pages for the iOS app Last Tin, published with GitHub Pages:
+Static pages for the iOS app Lid On, published with GitHub Pages:
 
 - Privacy Policy: `/privacy/` (German: `/de/privacy/`)
 - Support: `/support/` (German: `/de/support/`)
